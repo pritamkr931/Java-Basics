@@ -1,0 +1,12 @@
+package day4;
+
+public class Student {
+	
+	int Sid;
+	String sname;
+	char grade;
+	
+	void display() {
+		System.out.println(sname+ " "+Sid+" "+grade);
+	}
+}

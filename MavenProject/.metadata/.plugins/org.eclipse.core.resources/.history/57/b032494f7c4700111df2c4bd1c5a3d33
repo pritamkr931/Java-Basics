@@ -1,0 +1,22 @@
+package day4;
+
+public class StudentAssignMain {
+
+	public static void main(String[] args) {
+		
+		StudentAssig Stu1 = new StudentAssig();
+		StudentAssig Stu2 = new StudentAssig();
+		StudentAssig Stu3 = new StudentAssig();
+		
+		Stu1.SID= 1;
+		Stu1.Sname= "Alex";
+		Stu1.Sub1= 84.5;
+		Stu1.Sub2= 96.5;
+		Stu1.Sub3= 60;
+		
+		Stu1.getStuData();
+		Stu1.getStuMarks();
+		Stu1.totalMarks();
+	}
+
+}

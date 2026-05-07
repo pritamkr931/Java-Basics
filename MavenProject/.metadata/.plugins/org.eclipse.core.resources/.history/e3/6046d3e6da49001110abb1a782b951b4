@@ -1,0 +1,22 @@
+package day10;
+
+import java.util.HashMap;
+
+public class HashMapDemo {
+
+	public static void main(String[] args) {
+		
+		HashMap hm = new HashMap();
+		
+		hm.put(101, "John");
+		hm.put(102, "Jon");
+		hm.put(103, "Joy");
+		hm.put(104, "Jason");
+		hm.put(105, "Josh");
+		
+		System.out.println(hm);
+		
+		
+	}
+
+}

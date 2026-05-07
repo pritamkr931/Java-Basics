@@ -1,0 +1,14 @@
+package day3;
+
+public class StringMethods {
+	public static void main(String args[]) {
+		
+		String s ="    Welcome    ";
+		String s1 = "Home";
+		
+		System.out.println(s);
+		System.out.println(s.length()); // length() method to find the length of string
+		System.out.println(s.concat(s1)); // concat() method to append two string together
+		System.out.println(s.trim()); //trim() method to remove before and after spaces from string
+	}
+}

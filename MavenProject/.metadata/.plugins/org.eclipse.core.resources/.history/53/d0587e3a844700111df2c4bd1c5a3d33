@@ -1,0 +1,12 @@
+package day4;
+
+public class CalculationConstruct {
+	int x= 20;
+	int y= 30;
+	int z= 40;
+	
+	void sum()
+	{
+		
+	}
+}

@@ -1,0 +1,16 @@
+package day7;
+
+interface A
+{
+	int a= 30;
+	int b= 70;
+}
+
+public class AssignInterface {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

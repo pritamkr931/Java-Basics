@@ -1,0 +1,13 @@
+package day4;
+
+public class StudentAssig {
+	int SID;
+	String Sname;
+	double Sub1, Sub2, Sub3;
+	
+	void getStuData() 
+	{
+		int SID= 100;
+		String Sname = "Alex";
+	}
+}

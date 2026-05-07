@@ -1,0 +1,22 @@
+package day4;
+
+public class Calculation {
+	
+	int x=10;
+	int y=20;
+	
+	/*void sum() // Case-1: Not taking parameters and also not returning any value
+	{
+		System.out.println(x+y);
+	}*/
+	
+	void sum()  // Case-1: Not taking parameters but returning value
+	{
+		
+	}
+	
+	public static void main(String args[]) {
+		Calculation cal= new Calculation();
+		cal.sum(); //case1
+	}
+}

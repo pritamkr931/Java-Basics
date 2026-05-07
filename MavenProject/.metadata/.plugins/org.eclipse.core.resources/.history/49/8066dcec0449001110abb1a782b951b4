@@ -1,0 +1,15 @@
+package accessModifier_protected_public;
+import day7_AccessModifiers.Protected;
+
+public class Main extends A2{
+
+	public static void main(String[] args) {
+		
+		Main aobj = new Main();
+		
+		aobj.a=20; // accessible because class A1 is in the same package
+		aobj.show(); // accessible because method has default access and main is in same package
+
+	}
+
+}

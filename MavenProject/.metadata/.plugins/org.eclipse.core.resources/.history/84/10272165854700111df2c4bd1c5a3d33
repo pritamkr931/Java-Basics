@@ -1,0 +1,20 @@
+package day4;
+
+public class CalculationConstruct {
+
+		int x=20;
+		int y=30;
+		int z=40;
+
+	CalculationConstruct()
+	{
+		int a=x;
+		int b=y;
+		int c=z;
+	}
+	
+	void sum() {
+		System.out.println("Sum of 3 nos. are:" + (x+y+z));
+		
+	}
+}
