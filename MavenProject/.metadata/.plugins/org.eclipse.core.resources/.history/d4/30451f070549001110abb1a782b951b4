@@ -1,0 +1,13 @@
+package day7_AccessModifiers;
+
+
+public class A2
+{
+	protected int a =10; // protected variable can be accessed in other package
+	
+	protected void show() // protected variable can be accessed in other package
+	
+	{
+		System.out.println("Value of a is "+ a);
+	}
+}

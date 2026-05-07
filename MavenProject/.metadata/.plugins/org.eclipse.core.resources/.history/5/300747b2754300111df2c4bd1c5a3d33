@@ -1,0 +1,49 @@
+package day3;
+
+import java.util.Scanner;
+
+public class Assignment {
+	public static void main(String args[]) {
+		int a[] = {10,30,40,20};
+		Scanner sc =  new Scanner(System.in);
+
+		// 1. To Calculate total sum values of an array
+		System.out.println("------------------To Calculate total sum values of an array--------------");
+		int temp=0;
+		for(int i=0; i<a.length; i++) {
+
+			temp=temp + a[i];
+		}
+		System.out.println("Sum values of array: "+ temp );
+
+		// 2. To Search specific no. in an array
+		System.out.println("------------------To Search specific no. in an array----------------");
+		int comp = sc.nextInt(); //integer declaration and insertion in comp
+		int i;
+		for(i=0; i<a.length; i++) {
+			if(comp==a[i]) {
+				System.out.println("Number found at "+ i);
+				break;
+			}
+		}
+		if(i == a.length) {
+			System.out.println("Number not found in array");
+		}
+
+		// 3. Define an array with some string values, java program to search specific string in an array
+		System.out.println("------Define an array with some string values, java program to search specific string in an array---------");
+		String s[]= {"temp", "temp1", "temp2", "temp3"};
+		int j;
+		String comp1 = sc.next(); //string declaration and insertion in comp1
+
+		for(j=0;j<s.length;j++) {
+			if(comp1==s[j]) {
+				System.out.println("Number found at "+ j);
+				break;
+			}
+		}
+		if(j == s.length) {
+			System.out.println("String not found in array");
+		}
+	}
+}

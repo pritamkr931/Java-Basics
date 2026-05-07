@@ -1,0 +1,25 @@
+package day7_AccessModifiers;
+
+
+
+class A1
+{
+	int a =10; // default variable can be accessed within the package
+	void show() // default method can be accessed within the package
+	{
+		System.out.println("Value of a is "+ a);
+	}
+}
+
+public class Default {
+
+	public static void main(String[] args) {
+		
+		A1 aobj = new A1();
+		
+		aobj.a=20; // default variable is now accessible
+		aobj.show(); // default method is now accessible
+
+	}
+
+}

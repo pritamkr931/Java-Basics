@@ -1,0 +1,42 @@
+package day6;
+
+class A // Parent class
+{
+	int a;
+	void display() {
+		System.out.println(a);
+	}
+}
+
+class B extends A // Child class B inheriting parent class A properties
+{
+	int b;
+	void print() {
+		System.out.println(b);
+	}
+}
+
+class C extends B // Child class inheriting parent class B properties
+{
+	int c;
+	void show()
+	{
+		System.out.println(c);
+	}
+}
+
+public class MultiLevelInheritance {
+
+
+	public static void main(String[] args) {
+	C cobj= new C();
+	cobj.a = 10; //A
+	cobj.b = 20; //B
+	cobj.c = 30; //C
+	
+	cobj.display(); //A
+	cobj.print(); //B
+	cobj.show(); //C
+}
+	
+}

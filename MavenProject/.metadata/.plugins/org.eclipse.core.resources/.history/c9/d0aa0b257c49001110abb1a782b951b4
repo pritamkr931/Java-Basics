@@ -1,0 +1,15 @@
+package day8;
+
+public class CheckedExceptionExample {
+
+	public static void main(String[] args) {
+		
+		System.out.println("Program started");
+		
+		Thread.sleep(4000);
+		
+		System.out.println("Program exited");
+
+	}
+
+}

@@ -1,0 +1,12 @@
+package day5;
+
+public class AssignCalculationMain {
+
+	public static void main(String[] args) {
+		AssignCalculation cal = new AssignCalculation();
+		cal.sum(20, 30);
+		cal.sum(40, 50, 10);
+
+	}
+
+}

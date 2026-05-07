@@ -1,0 +1,18 @@
+package day8;
+
+public class ExceptionExamples {
+
+	public static void main(String[] args) {
+		
+		System.out.println("Program started");
+		System.out.println("Program running");
+		
+		int a = 100;
+		
+		System.out.println(a/0);
+		
+		System.out.println("Program completed");
+		System.out.println("Program exited");
+	}
+
+}

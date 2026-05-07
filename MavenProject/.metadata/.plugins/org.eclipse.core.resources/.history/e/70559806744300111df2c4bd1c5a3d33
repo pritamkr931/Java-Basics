@@ -1,0 +1,34 @@
+package day3;
+
+import java.util.Scanner;
+
+public class Assignment {
+	public static boolean main(String args[]) {
+		int a[] = {10,30,40,20};
+		Scanner sc =  new Scanner(System.in);
+		
+		// 1. To Calculate total sum values of an array
+		System.out.println("------------------To Calculate total sum values of an array--------------");
+		int temp=0;
+		for(int i=0; i<a.length; i++) {
+			
+			temp=temp + a[i];
+		}
+		System.out.println("Sum values of array: "+ temp );
+		
+		// 2. To Search specific no. in an array
+		System.out.println("------------------To Search specific no. in an array----------------");
+		int comp = sc.nextInt();
+		int i;
+		for(i=0; i<a.length; i++) {
+			if(comp==a[i]) {
+				System.out.println("Number found at "+ i);
+			break;	
+			return true;
+			}
+		}
+		if(i == a.length) {
+		System.out.println("Number not found in array");
+		}
+	}
+}

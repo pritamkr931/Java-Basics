@@ -1,0 +1,17 @@
+package day4;
+
+public class StudentMain {
+
+	public static void main(String[] args) {
+		
+		Student s1 = new Student();
+		
+		s1.sid= 1001;
+		s1.sname= "John";
+		s1.grade= 'D';
+		
+		s1.display();
+
+	}
+
+}

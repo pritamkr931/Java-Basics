@@ -1,0 +1,24 @@
+package day4;
+
+public class Constructor_Types_Demo {
+	int x;
+	int y;
+	
+	Constructor_Types_Demo()
+	{
+		x=10;
+		y=20;
+	}
+	
+	void display() {
+		System.out.println(x+y);
+	}
+	
+	public static void main(String[] args) {
+		
+		Constructor_Types_Demo cm =new Constructor_Types_Demo();
+		
+		cm.display();
+	}
+	
+}

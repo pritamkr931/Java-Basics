@@ -1,0 +1,21 @@
+package day3;
+
+public class Two_mutli_dimens_array {
+
+	public static void main(String[] args) {
+		
+		//Declaration of array
+		int a[][]= new int[3][2];
+		
+		//storing/ inserting the values
+		a[0][0]=10;
+		a[0][1]=20;
+		
+		a[1][0]=30;
+		a[1][1]=40;
+		
+		a[2][1]=15;
+		a[2][0]=25;
+	}
+
+}

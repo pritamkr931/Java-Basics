@@ -1,0 +1,17 @@
+package day6;
+
+public class AnimalSuper {
+	
+	String color ="White";
+	
+}
+
+class Dog extends AnimalSuper{
+	
+	String color = "Black";
+	
+	void displaycolor() {
+		System.out.println(color);
+	}
+
+}

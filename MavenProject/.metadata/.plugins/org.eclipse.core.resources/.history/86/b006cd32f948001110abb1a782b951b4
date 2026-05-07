@@ -1,0 +1,23 @@
+package day7_AccessModifiers;
+
+class A
+{
+	int a =10;
+	void show()
+	{
+		System.out.println("Value of a is "+ a);
+	}
+}
+
+public class Private {
+
+	public static void main(String[] args) {
+		
+		A aobj = new A();
+		
+		aobj.a=20;
+		aobj.show();
+
+	}
+
+}

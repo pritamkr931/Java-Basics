@@ -1,0 +1,10 @@
+package day5;
+
+public class AssignCalculation {
+
+	int sum(int x, int y)
+	{
+		System.out.println((x+y));
+		return (x+y);
+	}
+}

@@ -1,0 +1,52 @@
+package day6;
+
+class A // Parent class
+{
+	int a;
+	void display() {
+		System.out.println(a);
+	}
+}
+
+class B extends A // Child class inheriting parent class properties
+{
+	int b;
+	void print() {
+		System.out.println(b);
+	}
+}
+
+class C extends B
+{
+	int c;
+	void show()
+	{
+		System.out.println(c);
+	}
+}
+public class InheritanceExtend {
+
+	public static void main(String[] args) {
+		
+		/*A aobj= new A(); // Object creation of parent class 
+		aobj.a = 100;
+		aobj.display();*/
+		
+		/*B bobj= new B();
+		bobj.a = 10; //A
+		bobj.b = 20; //B
+		
+		bobj.display(); //A
+		bobj.print(); //B*/
+		
+		C cobj= new C();
+		cobj.a = 10; //A
+		cobj.b = 20; //B
+		cobj.c = 30; //C
+		
+		cobj.display(); //A
+		cobj.print(); //B
+		cobj.show(); //C
+	}
+
+}

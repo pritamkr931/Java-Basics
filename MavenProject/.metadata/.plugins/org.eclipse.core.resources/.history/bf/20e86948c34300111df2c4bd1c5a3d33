@@ -1,0 +1,19 @@
+package day3;
+
+import java.util.Scanner;
+
+public class Assignment_String {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		String s = sc.next();
+		String s1 = sc.next();
+		
+		System.out.println("1. -------------Compare two strings ignoring case differences------------");
+		System.out.println(s1.equalsIgnoreCase(s));
+		
+
+	}
+
+}

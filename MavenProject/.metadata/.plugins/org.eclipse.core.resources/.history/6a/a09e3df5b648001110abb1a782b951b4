@@ -1,0 +1,27 @@
+package day6;
+
+final class Bike1 // final class, so we cannot override this method in child class
+{
+	void run() 
+	{
+		System.out.println(speed);
+	}
+}
+
+class Honda1 extends Bike1 
+{
+	void run() // compile time error
+	{
+		super.run();
+		System.out.println("Honda Running.........");
+	}
+}
+
+public class FinalClass {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

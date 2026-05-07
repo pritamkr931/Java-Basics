@@ -1,0 +1,30 @@
+package day6;
+
+class Teacher
+{
+	String designation = "Teacher";
+	String collegeName = "Beginnersbook";
+	
+	void does() 
+	{
+		System.out.println("Teaching");
+		
+	}
+}
+
+class ComputerTeacher extends Teacher
+{
+	void does() 
+	{
+		System.out.println("Computer Teaching");
+		
+	}
+}
+public class Assignment {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

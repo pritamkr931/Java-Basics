@@ -1,0 +1,17 @@
+package day7;
+
+interface A3
+{
+	int a= 30;
+	int b= 70;
+}
+
+class B3 implements A3
+public class AssignInterface {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
