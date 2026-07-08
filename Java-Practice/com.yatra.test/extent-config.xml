@@ -1,0 +1,10 @@
+<extentreports>
+  <configuration>
+    <theme>dark</theme>
+    <encoding>UTF-8</encoding>
+    <protocol>HTTPS</protocol>
+    <documentTitle>Automation Report</documentTitle>
+    <reportName>Yatra Login Automation</reportName>
+    <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+  </configuration>
+</extentreports>
